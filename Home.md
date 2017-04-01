@@ -30,6 +30,7 @@ c)	At the command prompt, type
    C:\WINDOWS\system32>wmic volume get name, blocksize
       
 BlockSize  Name
+     
       4096       C:\
       4096       D:\
       65536      E:\
@@ -54,8 +55,7 @@ Install mongodb-win32-x86_64-enterprise-windows-64-3.4.2    (For Ops manager App
 
 
 
-
-b.	Click Run 
+1)	Click Run 
   
  
 
@@ -76,18 +76,22 @@ If you need to change the defaults like folder or drive, as done here or you can
 
 6)	Change the folder name to D:\MongoDB\Server\3.4\
  
-Click OK
+       Click OK
+
 7)	Click Install
  
 8)	Once completed, 
 
 9)	Go to Advanced system settings -> System variable -> add D:\MongoDB\Server\3.4\bin in the PATH.
-a.	From a admin  cmd prompt run the below  command
+       
+	From a admin  cmd prompt run the below  command
+
           SET PATH=%PATH%;D:\MongoDB\Server\3.4\bin
 
 
 10)	Go to Dos command. Run “mongo –- version” to verify the mongo is installed successfully.
-      Expected result::
+      
+Expected result::
 
 C:\Windows\system32>mongo --version
 MongoDB shell version v3.4.2
