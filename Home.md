@@ -47,6 +47,41 @@ Step 4::
 
 Install mongodb-win32-x86_64-enterprise-windows-64-3.4.2    (For Ops manager AppDb)
 
+ 
+
+
+
+
+
+b.	Click Run 
+ 
+
+
+
+2)	Click Next
+ 
+
+3)	Accept the agreement and Click Next.
+ 
+4)	Click Custom
+If you need to change the defaults like folder or drive, as done here or you can just pick the Complete and everything will be installed on the C-drive by default
+
+  
+
+5)	Click Browse.
+ 
+
+6)	Change the folder name to D:\MongoDB\Server\3.4\
+ 
+Click OK
+7)	Click Install
+ 
+8)	Once completed, 
+
+ 
+
+
+
 
  
 
