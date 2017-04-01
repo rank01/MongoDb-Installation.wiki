@@ -78,6 +78,28 @@ Click OK
  
 8)	Once completed, 
 
+9)	Go to Advanced system settings -> System variable -> add D:\MongoDB\Server\3.4\bin in the PATH.
+a.	From a admin  cmd prompt run the below  command
+          SET PATH=%PATH%;D:\MongoDB\Server\3.4\bin
+
+
+10)	Go to Dos command. Run “mongo –- version” to verify the mongo is installed successfully.
+      Expected result::
+
+C:\Windows\system32>mongo --version
+MongoDB shell version v3.4.2
+git version: 3f76e40c105fc223b3e5aac3e20dcd026b83b38b
+OpenSSL version: OpenSSL 1.0.1u-fips  22 Sep 2016
+allocator: tcmalloc
+modules: none
+build environment:
+    distmod: 2008plus-ssl
+    distarch: x86_64
+    target_arch: x86_64
+ 
+ 
+
+
  
 
 
