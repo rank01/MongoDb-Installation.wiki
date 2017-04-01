@@ -20,6 +20,7 @@ Install MongoDB Binary 3.4.2
 Validate data disk block size
 a)Format all SAN Data Drives (after D: ) to NTFS 64KB (cluster size). For drives housing snapshot folders,leave the cluster size at 4KB (default) i.e. Snapshot = R:\
 b)	Click Start, Click Run, Type cmd in the Open box, and then press ENTER.
+
 c)	At the command prompt, type 
        wmic volume get name, blocksize
          and then press ENTER.
@@ -27,7 +28,8 @@ c)	At the command prompt, type
 	Expected results::
 
    C:\WINDOWS\system32>wmic volume get name, blocksize
-      BlockSize  Name
+      
+BlockSize  Name
       4096       C:\
       4096       D:\
       65536      E:\
@@ -54,6 +56,7 @@ Install mongodb-win32-x86_64-enterprise-windows-64-3.4.2    (For Ops manager App
 
 
 b.	Click Run 
+  
  
 
 
