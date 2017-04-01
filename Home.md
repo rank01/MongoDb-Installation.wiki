@@ -1,11 +1,13 @@
-Welcome to the MongoDb-Installation wiki!
+Welcome to the MongoDb Ops Manager -Installation wiki!
+
+
 Step 1 ::
 
-Prerequisite 
+Prerequisites:: 
 1)	Login to the servers with admin rights. 
 2)	Make sure all physical servers have “interleaving enabled” to avoid performance problems. 
          http://frankdenneman.nl/2010/12/28/node-interleaving-enable-or-disable/
-3)	Make sure servers have drive letters below:
+3) 	Make sure servers have drive letters below:
 •	C: Operating system
 •	D: MongoDB binary, ops manager binary, automation agent binary, monitoring agent binary and all the logfiles.
 •	E: mongodb data files/logfiles
@@ -24,8 +26,34 @@ c)	At the command prompt, type
 
 	Expected results::
 
-C:\WINDOWS\system32>wmic volume get name, blocksize
-BlockSize  Name
-4096       C:\
-4096       D:\
-65536      E:\
+   C:\WINDOWS\system32>wmic volume get name, blocksize
+      BlockSize  Name
+      4096       C:\
+      4096       D:\
+      65536      E:\
+d)	Download  vcredist_x64.exe from http://originaldll.com/file/vcredist_x64.exe/36865.html
+
+	Click “run as Administrator” on vcredist_x64.exe
+
+Step 3::
+
+
+Download mongod Enterprise:
+
+https://www.mongodb.com/download-center#enterprise
+
+
+Step 4::
+
+Install mongodb-win32-x86_64-enterprise-windows-64-3.4.2    (For Ops manager AppDb)
+
+
+ 
+
+
+
+
+ 
+
+
+ 
