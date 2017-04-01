@@ -19,10 +19,12 @@ Prerequisites::
 Step 2 ::
 
 Install MongoDB Binary 3.4.2
+
 Validate data disk block size
+
 a)Format all SAN Data Drives (after D: ) to NTFS 64KB (cluster size).
  For drives housing snapshot folders,leave the 
-cluster size at 4KB (default) i.e. Snapshot = R:\
+  cluster size at 4KB (default) i.e. Snapshot = R:\
 b)	Click Start, Click Run, Type cmd in the Open box, and then press ENTER.
 
 c)	At the command prompt, type 
@@ -101,10 +103,15 @@ Expected result::
 C:\Windows\system32>mongo --version
 
 MongoDB shell version v3.4.2
+
 git version: 3f76e40c105fc223b3e5aac3e20dcd026b83b38b
+
 OpenSSL version: OpenSSL 1.0.1u-fips  22 Sep 2016
+
 allocator: tcmalloc
+
 modules: none
+
 build environment:
     distmod: 2008plus-ssl
     distarch: x86_64
