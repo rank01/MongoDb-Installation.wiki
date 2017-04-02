@@ -119,6 +119,40 @@ build environment:
     distarch: x86_64
 
     target_arch: x86_64
+
+Step 5::
+
+Setup MongoDB App database (for ops manager)
+
+1)	Create directory:
+
+mkdir e:\mongodb_opsmanager\cfg\log
+
+mkdir e:\mongodb_opsmanager\data\cluster\
+
+2)	Create mongod.cfg file and store under e:\mongodb_opsmanager\cfg\
+
+Mongod.cfg  :: The sample file
+
+
+systemLog:
+    destination: file
+    path: e:\mongodb_opsmanager\cfg\log\mongod.log
+storage:
+    dbPath: e:\mongodb_opsmanager\data\cluster
+    journal:
+           enabled: true
+    wiredTiger:
+      engineConfig:
+         cacheSizeGB: 8
+net:
+   port: 27017
+replication:
+    replSetName: prod_dcp_opsrs
+security:
+    keyFile: e:\mongodb_opsmanager\cfg\mongoKeyFile
+
+
  
  
 
