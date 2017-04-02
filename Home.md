@@ -114,11 +114,13 @@ modules: none
 
 build environment:
     
-   distmod: 2008plus-ssl
+    
+    distmod: 2008plus-ssl
 
     distarch: x86_64
 
     target_arch: x86_64
+
 
 Step 5::
 
@@ -136,21 +138,37 @@ Mongod.cfg  :: The sample file
 
 
 systemLog:
+
     destination: file
+
     path: e:\mongodb_opsmanager\cfg\log\mongod.log
+
 storage:
+
     dbPath: e:\mongodb_opsmanager\data\cluster
+
     journal:
+
            enabled: true
+
     wiredTiger:
+
       engineConfig:
+
          cacheSizeGB: 8
+
 net:
+
    port: 27017
+
 replication:
+
     replSetName: prod_dcp_opsrs
+
 security:
+
     keyFile: e:\mongodb_opsmanager\cfg\mongoKeyFile
+
 
 
  
